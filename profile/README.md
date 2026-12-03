@@ -30,7 +30,7 @@
 <td width="33%" valign="top">
 
 **PHP**
-- [Laravel](https://github.com/escalated-dev/escalated-laravel)
+- [Laravel PHP](https://github.com/escalated-dev/escalated-laravel)
 - [Symfony](https://github.com/escalated-dev/escalated-symfony)
 - [WordPress](https://github.com/escalated-dev/escalated-wordpress)
 - [Filament](https://github.com/escalated-dev/escalated-filament)
