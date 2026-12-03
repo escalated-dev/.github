@@ -54,6 +54,7 @@
 - [Go](https://github.com/escalated-dev/escalated-go)
 - [.NET](https://github.com/escalated-dev/escalated-dotnet)
 - [Spring](https://github.com/escalated-dev/escalated-spring)
+- [Laravel Rust](https://github.com/escalated-dev/escalated-laravel-rust)
 
 </td>
 </tr>
