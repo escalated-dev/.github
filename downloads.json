@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-05T04:31:07Z",
+  "complete": true,
+  "total": 192141,
+  "refreshedAt": "2026-12-05T04:31:07Z",
+  "sources": [
+    {
+      "key": "packagist:escalated-dev/escalated-laravel",
+      "registry": "Packagist",
+      "package": "escalated-dev/escalated-laravel",
+      "downloads": 74632,
+      "url": "https://packagist.org/packages/escalated-dev/escalated-laravel/stats.json",
+      "fetchedAt": "2026-12-05T04:31:07Z",
+      "attemptedAt": "2026-12-05T04:31:07Z",
+      "stale": false,
+      "lastError": null,
+      "through": null,
+      "zipAssets": null,
+      "queries": []
+    },
+    {
+      "key": "packagist:escalated-dev/escalated-filament",
+      "registry": "Packagist",
+      "package": "escalated-dev/escalated-filament",
+      "downloads": 7265,
+      "url": "https://packagist.org/packages/escalated-dev/escalated-filament/stats.json",
+      "fetchedAt": "2026-12-05T04:31:07Z",
+      "attemptedAt": "2026-12-05T04:31:07Z",
+      "stale": false,
+      "lastError": null,
+      "through": null,
+      "zipAssets": null,
+      "queries": []
+    },
+    {
+      "key": "packagist:escalated-dev/locale",
+      "registry": "Packagist",
+      "package": "escalated-dev/locale",
+      "downloads": 72142,
+      "url": "https://packagist.org/packages/escalated-dev/locale/stats.json",
+      "fetchedAt": "2026-12-05T04:31:07Z",
+      "attemptedAt": "2026-12-05T04:31:07Z",
+      "stale": false,
+      "lastError": null,
+      "through": null,
+      "zipAssets": null,
+      "queries": []
+    },
+    {
+      "key": "npm:@escalated-dev/escalated",
+      "registry": "npm",
+      "package": "@escalated-dev/escalated",
+      "downloads": 16522,
+      "url": "https://www.npmjs.com/package/@escalated-dev/escalated",
+      "fetchedAt": "2026-12-05T04:31:07Z",
+      "attemptedAt": "2026-12-05T04:31:07Z",
+      "stale": false,
+      "lastError": null,
+      "through": "2026-12-03",
+      "zipAssets": null,
+      "queries": [
+        {
+          "start": "2026-02-08",
+          "end": "2026-12-03",
+          "downloads": 16522,
+          "url": "https://api.npmjs.org/downloads/point/2026-02-08:2026-12-03/@escalated-dev/escalated",
+          "complete": false
+        }
+      ]
+    },
+    {
+      "key": "npm:@escalated-dev/locale",
+      "registry": "npm",
+      "package": "@escalated-dev/locale",
+      "downloads": 10081,
+      "url": "https://www.npmjs.com/package/@escalated-dev/locale",
+      "fetchedAt": "2026-12-05T04:31:07Z",
+      "attemptedAt": "2026-12-05T04:31:07Z",
+      "stale": false,
+      "lastError": null,
+      "through": "2026-12-03",
+      "zipAssets": null,
+      "queries": [
+        {
+          "start": "2026-05-02",
+          "end": "2026-12-03",
+          "downloads": 10081,
+          "url": "https://api.npmjs.org/downloads/point/2026-05-02:2026-12-03/@escalated-dev/locale",
+          "complete": false
+        }
+      ]
+    },
+    {
+      "key": "npm:@escalated-dev/plugin-sdk",
+      "registry": "npm",
+      "package": "@escalated-dev/plugin-sdk",
+      "downloads": 348,
+      "url": "https://www.npmjs.com/package/@escalated-dev/plugin-sdk",
+      "fetchedAt": "2026-12-05T04:31:07Z",
+      "attemptedAt": "2026-12-05T04:31:07Z",
+      "stale": false,
+      "lastError": null,
+      "through": "2026-12-03",
+      "zipAssets": null,
+      "queries": [
+        {
+          "start": "2026-04-23",
+          "end": "2026-12-03",
+          "downloads": 348,
+          "url": "https://api.npmjs.org/downloads/point/2026-04-23:2026-12-03/@escalated-dev/plugin-sdk",
+          "complete": false
+        }
+      ]
+    },
+    {
+      "key": "pypi:escalated-django",
+      "registry": "PyPI",
+      "package": "escalated-django",
+      "downloads": 10680,
+      "url": "https://sql-clickhouse.clickhouse.com/?user=play&query=SELECT%20sum(count)%20AS%20downloads%2C%20max(date)%20AS%20through_date%20FROM%20pypi.pypi_downloads_per_day%20WHERE%20project%20%3D%20'escalated-django'%20AND%20date%20%3C%20toDate(now('UTC'))%20FORMAT%20JSON",
+      "fetchedAt": "2026-12-05T04:31:07Z",
+      "attemptedAt": "2026-12-05T04:31:07Z",
+      "stale": false,
+      "lastError": null,
+      "through": "2026-12-04",
+      "zipAssets": null,
+      "queries": []
+    },
+    {
+      "key": "rubygems:escalated",
+      "registry": "RubyGems",
+      "package": "escalated",
+      "downloads": 349,
+      "url": "https://rubygems.org/api/v1/gems/escalated.json",
+      "fetchedAt": "2026-12-05T04:31:07Z",
+      "attemptedAt": "2026-12-05T04:31:07Z",
+      "stale": false,
+      "lastError": null,
+      "through": null,
+      "zipAssets": null,
+      "queries": []
+    },
+    {
+      "key": "github-releases:escalated-dev/escalated-wordpress",
+      "registry": "GitHub Releases",
+      "package": "escalated-dev/escalated-wordpress",
+      "downloads": 79,
+      "url": "https://api.github.com/repos/escalated-dev/escalated-wordpress/releases?per_page=100",
+      "fetchedAt": "2026-12-05T04:31:07Z",
+      "attemptedAt": "2026-12-05T04:31:07Z",
+      "stale": false,
+      "lastError": null,
+      "through": null,
+      "zipAssets": 22,
+      "queries": []
+    },
+    {
+      "key": "github-releases:escalated-dev/escalated-plugin-community",
+      "registry": "GitHub Releases",
+      "package": "escalated-dev/escalated-plugin-community",
+      "downloads": 9,
+      "url": "https://api.github.com/repos/escalated-dev/escalated-plugin-community/releases?per_page=100",
+      "fetchedAt": "2026-12-05T04:31:07Z",
+      "attemptedAt": "2026-12-05T04:31:07Z",
+      "stale": false,
+      "lastError": null,
+      "through": null,
+      "zipAssets": 1,
+      "queries": []
+    },
+    {
+      "key": "github-releases:escalated-dev/escalated-plugin-slack",
+      "registry": "GitHub Releases",
+      "package": "escalated-dev/escalated-plugin-slack",
+      "downloads": 9,
+      "url": "https://api.github.com/repos/escalated-dev/escalated-plugin-slack/releases?per_page=100",
+      "fetchedAt": "2026-12-05T04:31:07Z",
+      "attemptedAt": "2026-12-05T04:31:07Z",
+      "stale": false,
+      "lastError": null,
+      "through": null,
+      "zipAssets": 1,
+      "queries": []
+    },
+    {
+      "key": "github-releases:escalated-dev/escalated-plugin-nps",
+      "registry": "GitHub Releases",
+      "package": "escalated-dev/escalated-plugin-nps",
+      "downloads": 9,
+      "url": "https://api.github.com/repos/escalated-dev/escalated-plugin-nps/releases?per_page=100",
+      "fetchedAt": "2026-12-05T04:31:07Z",
+      "attemptedAt": "2026-12-05T04:31:07Z",
+      "stale": false,
+      "lastError": null,
+      "through": null,
+      "zipAssets": 1,
+      "queries": []
+    },
+    {
+      "key": "github-releases:escalated-dev/escalated-plugin-jira",
+      "registry": "GitHub Releases",
+      "package": "escalated-dev/escalated-plugin-jira",
+      "downloads": 8,
+      "url": "https://api.github.com/repos/escalated-dev/escalated-plugin-jira/releases?per_page=100",
+      "fetchedAt": "2026-12-05T04:31:07Z",
+      "attemptedAt": "2026-12-05T04:31:07Z",
+      "stale": false,
+      "lastError": null,
+      "through": null,
+      "zipAssets": 1,
+      "queries": []
+    },
+    {
+      "key": "github-releases:escalated-dev/escalated-plugin-marketplace",
+      "registry": "GitHub Releases",
+      "package": "escalated-dev/escalated-plugin-marketplace",
+      "downloads": 6,
+      "url": "https://api.github.com/repos/escalated-dev/escalated-plugin-marketplace/releases?per_page=100",
+      "fetchedAt": "2026-12-05T04:31:07Z",
+      "attemptedAt": "2026-12-05T04:31:07Z",
+      "stale": false,
+      "lastError": null,
+      "through": null,
+      "zipAssets": 1,
+      "queries": []
+    },
+    {
+      "key": "github-releases:escalated-dev/escalated-plugin-web-widget",
+      "registry": "GitHub Releases",
+      "package": "escalated-dev/escalated-plugin-web-widget",
+      "downloads": 2,
+      "url": "https://api.github.com/repos/escalated-dev/escalated-plugin-web-widget/releases?per_page=100",
+      "fetchedAt": "2026-12-05T04:31:07Z",
+      "attemptedAt": "2026-12-05T04:31:07Z",
+      "stale": false,
+      "lastError": null,
+      "through": null,
+      "zipAssets": 1,
+      "queries": []
+    }
+  ]
+}
