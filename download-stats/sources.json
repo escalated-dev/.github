@@ -1,0 +1,27 @@
+{
+  "packagist": [
+    "escalated-dev/escalated-laravel",
+    "escalated-dev/escalated-filament",
+    "escalated-dev/locale"
+  ],
+  "npm": [
+    "@escalated-dev/escalated",
+    "@escalated-dev/locale",
+    "@escalated-dev/plugin-sdk"
+  ],
+  "pypi": [
+    "escalated-django"
+  ],
+  "rubygems": [
+    "escalated"
+  ],
+  "github-releases": [
+    "escalated-dev/escalated-wordpress",
+    "escalated-dev/escalated-plugin-community",
+    "escalated-dev/escalated-plugin-slack",
+    "escalated-dev/escalated-plugin-nps",
+    "escalated-dev/escalated-plugin-jira",
+    "escalated-dev/escalated-plugin-marketplace",
+    "escalated-dev/escalated-plugin-web-widget"
+  ]
+}
